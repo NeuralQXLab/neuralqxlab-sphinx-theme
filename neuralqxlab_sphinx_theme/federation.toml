@@ -1,0 +1,11 @@
+# Federation registry — add new packages here as the ecosystem grows.
+
+[[packages]]
+name        = "netket_foundation"
+url         = "https://neuralqxlab.github.io/netket_foundation/"
+description = "Foundation models for NetKet"
+
+[[packages]]
+name        = "nqxpack"
+url         = "https://neuralqxlab.github.io/nqxpack/"
+description = "Serialisation for scientific ML objects"

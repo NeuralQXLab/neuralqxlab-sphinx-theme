@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "neuralqxlab-sphinx-theme"
+version = "0.1.0"
+description = "Shared Sphinx theme for NeuralQXLab packages"
+requires-python = ">=3.11"
+dependencies = [
+    "sphinx-book-theme>=1.1",
+    "sphinx>=7.0",
+    "myst-parser>=3.0",
+    "sphinx-autodoc-typehints>=2.0",
+    "sphinx-design>=0.6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["neuralqxlab_sphinx_theme"]
